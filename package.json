@@ -19,9 +19,11 @@
   "description": "",
   "devDependencies": {
     "chai": "^4.5.0",
-    "mocha": "^11.7.4"
+    "mocha": "^11.7.4",
+    "supertest": "^7.1.4"
   },
   "dependencies": {
-    "assert": "^2.1.0"
+    "assert": "^2.1.0",
+    "express": "^5.1.0"
   }
 }
