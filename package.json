@@ -1,0 +1,26 @@
+{
+  "name": "testing-project",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "mocha ./tests/**/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NataliiaYakovenko/testing-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/NataliiaYakovenko/testing-project/issues"
+  },
+  "homepage": "https://github.com/NataliiaYakovenko/testing-project#readme",
+  "description": "",
+  "devDependencies": {
+    "mocha": "^11.7.4"
+  },
+  "dependencies": {
+    "assert": "^2.1.0"
+  }
+}
